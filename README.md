@@ -58,11 +58,12 @@
 
 ---
 
-## 📦 Setup & Installation
+## 📦 NO PERMISSION IS ALLOWED TO - Setup & Installation of this Github Repository..
 
 ```bash
-git clone https://github.com/GurmanSingh7/Garrys-Dev-Team-Project-Fully-Animated-Transisted.git
-cd Garrys-Dev-Team-Project-Fully-Animated-Transisted
+Cloning the Repo with its entire content leads to facing a consequences towards you.
+
+Be Alert ⚠ and Be Aware for Cloning this Repository
 ```
 
 👉 Open **index.html** in your browser
